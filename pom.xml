@@ -5,7 +5,7 @@
     <artifactId>imb-etl</artifactId>
     <name>IMB ETL</name>
     <description>ETL Project for IMB OpenMRS instances</description>
-    <version>1.0.0-SNAPSHOT</version>
+    <version>1.1.0-SNAPSHOT</version>
     <packaging>jar</packaging>
 
     <developers>
