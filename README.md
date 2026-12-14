@@ -4,6 +4,8 @@ IMB-ETL - ETL Jobs to support reporting and analytics from OpenMRS at IMB
 This project is based off of the original [PIH Pentaho](https://github.com/PIH/pih-pentaho) project, and adapted 
 to enable growth beyond Pentaho and to allow for execution through the [PETL](https://github.com/PIH/petl) ETL tool.
 
+Writing ETL SQL? Read PETL's [SQL performance guide](https://github.com/PIH/petl/tree/master/docs/sql-performance) first.
+
 # Installation
 
 For implementers, see [Puppet](https://github.com/PIH/mirebalais-puppet/tree/master/mirebalais-modules/petl)
